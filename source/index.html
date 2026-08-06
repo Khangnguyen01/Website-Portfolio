@@ -1,0 +1,509 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khang Phuc Nguyen — Data Analyst</title>
+  <meta name="description" content="Khang Phuc Nguyen — a data analyst turning messy, real-world data into decisions gaming, e-commerce and fintech teams actually act on." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.85em' font-size='85' font-family='Georgia,serif'>N</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <div id="bg3d" aria-hidden="true"></div>
+  <div id="scrollProgress" aria-hidden="true"></div>
+  <header class="nav">
+    <a href="#top" class="nav-brand"><span class="mark">NPK</span>Khang Phuc Nguyen</a>
+    <nav class="nav-links">
+      <a href="#work">Work</a>
+      <a href="#cases">Case studies</a>
+      <a href="#dashboards">Dashboards</a>
+      <a href="#experience">Experience</a>
+      <a href="#toolkit">Toolkit</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- ============================================================ HERO + ABOUT, PINNED PORTRAIT -->
+    <section class="pin-hero" id="pinHero">
+      <div class="pin-bg" aria-hidden="true"></div>
+      <div class="wrap pin-grid">
+        <div class="pin-track">
+          <div class="pin-panel">
+            <p class="hero-tag reveal in"><span class="dot"></span>Open to data analyst roles</p>
+            <h1 class="reveal in">Turning raw data into <em>decisions</em> people act on.</h1>
+            <p class="hero-lede reveal in">Hi, I'm Khang Phuc Nguyen — a data analyst who's spent three years moving between gaming, e-commerce and fintech, chasing the same question every time: what should we actually do next?</p>
+            <a class="hero-cta reveal in" href="/assets/Khang-Phuc-Nguyen-CV.pdf" download="Khang-Phuc-Nguyen-CV.pdf">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 19h16"/></svg>
+              Download CV
+            </a>
+            <div class="hero-stats reveal in">
+              <div class="stat"><b>3+</b><span>Years in data</span></div>
+              <div class="stat"><b>11</b><span>Shipped projects</span></div>
+              <div class="stat"><b>3</b><span>In-depth case studies</span></div>
+            </div>
+            <div class="chart-wrap reveal in" id="chartReveal">
+              <canvas id="noiseChart" width="1100" height="260" role="img" aria-label="An animated chart showing scattered, noisy data points resolving into a single clean upward trend line"></canvas>
+              <div class="chart-caption"><span>92 raw data points</span><span>→ resolved trend, 30-day window</span></div>
+            </div>
+          </div>
+
+          <div class="pin-panel pin-panel--about reveal" id="about">
+            <p class="eyebrow">About</p>
+            <p class="about-lead">I turn sprawling, messy datasets into a specific answer — why a number moved, what to do about it, and how confident to be about the recommendation. The tools change by project; that question doesn't.</p>
+            <p style="margin-top:1.4rem;color:var(--ink-dim);max-width:52ch;">I started in Marketing Management at National Economics University, then moved into data because I liked the "why" question more than the "how many likes" one.</p>
+            <ul class="factlist">
+              <li><span>Currently</span><b>Data Analyst @ Viettel Digital Service</b></li>
+              <li><span>Self-study</span><b>Wrote a 22-module ML curriculum, foundations through MLOps</b></li>
+            </ul>
+            <div class="about-card">
+              <h3>Education</h3>
+              <ul>
+                <li><b>National Economics University</b> — Marketing Management,<br />Sep 2019 – Jul 2023</li>
+                <li>GPA 3.61/4.0 — High Distinction</li>
+                <li>Top 10 GPA · Master's scholarship</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="pin-media">
+          <div class="pin-frame">
+            <img class="hero-portrait" src="/assets/portrait2.jpg" alt="Portrait of Khang Phuc Nguyen" width="280" height="280" loading="eager" />
+            <span class="pin-frame-dot" aria-hidden="true"></span>
+          </div>
+          <p class="pin-caption">Khang Phuc Nguyen<span>Data Analyst · est. 2023</span></p>
+        </div>
+      </div>
+    </section>
+
+    <hr class="hr" />
+
+    <!-- ============================================================ SELECTED WORK -->
+    <section id="work">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Selected work</p>
+          <h2>Featured projects.</h2>
+          <p>Eleven projects spanning data engineering, machine learning, BI and automation — pick a discipline to see the work in it.</p>
+        </div>
+
+        <div class="proj-tabs reveal" role="tablist" aria-label="Filter projects by discipline">
+          <button type="button" class="proj-tab" data-cat="Data Engineering">Data Engineering<span class="count">2</span></button>
+          <button type="button" class="proj-tab" data-cat="BI &amp; Visualization">BI &amp; Visualization<span class="count">1</span></button>
+          <button type="button" class="proj-tab" data-cat="Automation">Automation<span class="count">1</span></button>
+          <button type="button" class="proj-tab" data-cat="Machine Learning">Machine Learning<span class="count">4</span></button>
+          <button type="button" class="proj-tab" data-cat="Analytics">Analytics<span class="count">3</span></button>
+        </div>
+
+        <ul class="worklist reveal" id="worklist">
+          <li data-cat="Data Engineering"><a href="https://github.com/Khangnguyen01/ETL-Pipeline-for-Dashboard" target="_blank" rel="noopener noreferrer">
+            <span>
+              <span class="w-title">End-to-End ETL Pipeline</span>
+              <p class="w-desc">dbt, Airflow and Docker automating data workflows into BigQuery, with automated data-quality tests.</p>
+              <p class="w-impact">Result — replaces manual data pulls with a scheduled pipeline; quality tests run before anything reaches the dashboard.</p>
+              <span class="w-tools">
+                <span class="kn-logo"><img src="https://api.iconify.design/logos/dbt-icon.svg" alt="dbt" loading="lazy" /></span>
+                <span class="kn-logo"><img src="https://api.iconify.design/logos/airflow-icon.svg" alt="Airflow" loading="lazy" /></span>
+                <span class="kn-logo"><img src="https://api.iconify.design/logos/docker-icon.svg" alt="Docker" loading="lazy" /></span>
+                <span class="kn-logo"><img src="https://api.iconify.design/simple-icons/googlebigquery.svg?color=%234285F4" alt="BigQuery" loading="lazy" /></span>
+              </span>
+            </span>
+            <span class="w-arrow">Data Engineering ↗</span>
+          </a></li>
+          <li data-cat="BI &amp; Visualization"><a href="https://app.powerbi.com/view?r=eyJrIjoiZDIxMzA0MTYtNjM1NS00MTQ2LWFjOTctN2I5OWI2ZTMzZDhlIiwidCI6ImZiMjRhMjBjLThkYjQtNGFmNS1hN2YxLTVmNjNmN2JiYzRjOSIsImMiOjZ9" target="_blank" rel="noopener noreferrer">
+            <span>
+              <span class="w-title">Daily Business Dashboard</span>
+              <p class="w-desc">Interactive Power BI dashboard for daily campaign performance and revenue tracking.</p>
+              <p class="w-impact">Result — one dashboard replaces the daily manual pull-and-format routine for campaign and revenue numbers.</p>
+              <span class="w-tools">
+                <span class="kn-logo"><img src="https://api.iconify.design/logos/microsoft-power-bi.svg" alt="Power BI" loading="lazy" /></span>
+              </span>
+            </span>
+            <span class="w-arrow">BI &amp; Visualization ↗</span>
+          </a></li>
+          <li data-cat="Data Engineering"><a href="https://github.com/Khangnguyen01/Bulk-Create-Flatten-Table-BigQuery" target="_blank" rel="noopener noreferrer">
+            <span>
+              <span class="w-title">BigQuery Table Automation</span>
+              <p class="w-desc">Bulk-creates flattened event tables on BigQuery in minutes, streamlining preprocessing.</p>
+              <p class="w-impact">Result — a multi-step manual flattening job becomes one script run, with daily incremental updates after that.</p>
+              <span class="w-tools">
+                <span class="kn-logo"><img src="https://api.iconify.design/simple-icons/googlebigquery.svg?color=%234285F4" alt="BigQuery" loading="lazy" /></span>
+                <span class="kn-logo"><img src="https://api.iconify.design/logos/pandas-icon.svg" alt="Pandas" loading="lazy" /></span>
+                <span class="kn-logo"><img src="https://api.iconify.design/logos/numpy.svg" alt="NumPy" loading="lazy" /></span>
+              </span>
+            </span>
+            <span class="w-arrow">Data Engineering ↗</span>
+          </a></li>
+          <li data-cat="Automation"><a href="https://github.com/Khangnguyen01/BS-Auto-Weekly-Marketing-Data-Report" target="_blank" rel="noopener noreferrer">
+            <span>
+              <span class="w-title">Auto Marketing Report</span>
+              <p class="w-desc">Automated weekly marketing report via Gmail API and Selenium, start to finish.</p>
+              <p class="w-impact">Result — ships six brand/market reports a week with zero manual steps, and holds the run instead of shipping data with missing SKUs.</p>
+              <span class="w-tools">
+                <span class="kn-logo"><img src="https://api.iconify.design/simple-icons/gmail.svg?color=%23EA4335" alt="Gmail API" loading="lazy" /></span>
+                <span class="kn-logo"><img src="https://api.iconify.design/simple-icons/selenium.svg?color=%2343B02A" alt="Selenium" loading="lazy" /></span>
+                <span class="kn-logo"><img src="https://api.iconify.design/logos/pandas-icon.svg" alt="Pandas" loading="lazy" /></span>
+              </span>
+            </span>
+            <span class="w-arrow">Automation ↗</span>
+          </a></li>
+          <li data-cat="Machine Learning"><a href="https://github.com/Khangnguyen01/Predict-IAP-Users-from-Login-Phrase" target="_blank" rel="noopener noreferrer">
+            <span>
+              <span class="w-title">IAP User Prediction</span>
+              <p class="w-desc">ML model predicting in-app purchase behavior from user login patterns.</p>
+              <p class="w-impact">Result — flags likely payers early enough to act on, from login-pattern signals alone.</p>
+              <span class="w-tools">
+                <span class="kn" title="Classification"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="4" r="1.5"/><circle cx="5" cy="20" r="1.5"/><circle cx="19" cy="20" r="1.5"/><path d="M12 5.6 5 18.4M12 5.6l7 12.8"/></svg></span>
+                <span class="kn-logo"><img src="https://api.iconify.design/logos/jupyter.svg" alt="Jupyter Notebook" loading="lazy" /></span>
+              </span>
+            </span>
+            <span class="w-arrow">Machine Learning ↗</span>
+          </a></li>
+          <li data-cat="Analytics"><a href="https://github.com/Khangnguyen01/Analyst-IAP-Users-Behavior" target="_blank" rel="noopener noreferrer">
+            <span>
+              <span class="w-title">User Behavior Analysis</span>
+              <p class="w-desc">Statistical analysis of IAP user behavior to identify key engagement drivers.</p>
+              <p class="w-impact">Result — traced engagement swings back to specific behavioral drivers, not just a headline number.</p>
+              <span class="w-tools">
+                <span class="kn-logo"><img src="https://api.iconify.design/simple-icons/googlebigquery.svg?color=%234285F4" alt="BigQuery" loading="lazy" /></span>
+                <span class="kn" title="Statistics"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 20h18M3 20c3-1 4-14 9-14s6 13 9 14"/></svg></span>
+                <span class="kn-logo"><img src="https://api.iconify.design/logos/jupyter.svg" alt="Jupyter Notebook" loading="lazy" /></span>
+              </span>
+            </span>
+            <span class="w-arrow">Analytics ↗</span>
+          </a></li>
+          <li data-cat="Machine Learning"><a href="https://github.com/Khangnguyen01/Predict-Campaign-LTV" target="_blank" rel="noopener noreferrer">
+            <span>
+              <span class="w-title">Predict Campaign ROAS &amp; LTV</span>
+              <p class="w-desc">ML model predicting ROAS and LTV for UA campaigns at D3, D7, D14 and D30.</p>
+              <p class="w-impact">Result — gives UA spend calls a forward-looking number at D3, instead of waiting until D30 to know if a campaign worked.</p>
+              <span class="w-tools">
+                <span class="kn-logo"><img src="https://api.iconify.design/simple-icons/googlebigquery.svg?color=%234285F4" alt="BigQuery" loading="lazy" /></span>
+                <span class="kn" title="Regression"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="4" cy="17" r="1.3"/><circle cx="9" cy="12" r="1.3"/><circle cx="14" cy="15" r="1.3"/><circle cx="19" cy="6" r="1.3"/><path d="M2 19 20 5"/></svg></span>
+              </span>
+            </span>
+            <span class="w-arrow">Machine Learning ↗</span>
+          </a></li>
+          <li data-cat="Analytics"><a href="https://github.com/Khangnguyen01/Pay-Rate-Analyst-Check" target="_blank" rel="noopener noreferrer">
+            <span>
+              <span class="w-title">Pay Rate Analyst Check</span>
+              <p class="w-desc">Diagnosed the drivers behind pay-rate changes, end to end.</p>
+              <p class="w-impact">Result — traced a pay-rate swing back to its actual driver instead of leaving it as an unexplained number on a report.</p>
+              <span class="w-tools">
+                <span class="kn-logo"><img src="https://api.iconify.design/simple-icons/googlebigquery.svg?color=%234285F4" alt="BigQuery" loading="lazy" /></span>
+                <span class="kn" title="Statistics"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 20h18M3 20c3-1 4-14 9-14s6 13 9 14"/></svg></span>
+                <span class="kn-logo"><img src="https://api.iconify.design/logos/jupyter.svg" alt="Jupyter Notebook" loading="lazy" /></span>
+              </span>
+            </span>
+            <span class="w-arrow">Analytics ↗</span>
+          </a></li>
+          <li data-cat="Analytics"><a href="https://github.com/Khangnguyen01/amazon-ads-campaign-analyst" target="_blank" rel="noopener noreferrer">
+            <span>
+              <span class="w-title">Amazon Ads &amp; Sales Performance Analyst</span>
+              <p class="w-desc">Five-module analytics suite for an Amazon seller account — keyword scale/kill calls, weekly sales diagnostics, demand and inventory forecasting, and A/B-test analysis, on data built to mirror how Amazon actually reports numbers.</p>
+              <p class="w-impact">Result — backtested three forecasting approaches and shipped whichever won on the backtest, not the fanciest one; the ML model lost to Holt-Winters.</p>
+              <span class="w-tools">
+                <span class="kn-logo"><img src="https://api.iconify.design/logos/python.svg" alt="Python" loading="lazy" /></span>
+                <span class="kn-logo"><img src="https://api.iconify.design/logos/pandas-icon.svg" alt="Pandas" loading="lazy" /></span>
+                <span class="kn" title="Statistics"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 20h18M3 20c3-1 4-14 9-14s6 13 9 14"/></svg></span>
+                <span class="kn-logo"><img src="https://api.iconify.design/logos/jupyter.svg" alt="Jupyter Notebook" loading="lazy" /></span>
+              </span>
+            </span>
+            <span class="w-arrow">Analytics ↗</span>
+          </a></li>
+          <li data-cat="Machine Learning"><a href="https://github.com/Khangnguyen01/mobile-game-analyst" target="_blank" rel="noopener noreferrer">
+            <span>
+              <span class="w-title">Mobile Game Analyst</span>
+              <p class="w-desc">Five-module live-ops analytics suite for a level-based mobile puzzle game — difficulty as the core lever for retention and monetization, from level design up through UA spend decisions.</p>
+              <p class="w-impact">Result — onboarding funnel diagnostics hit 96.6% agreement against a hidden ground-truth label, with every miss traced to one specific mechanism.</p>
+              <span class="w-tools">
+                <span class="kn-logo"><img src="https://api.iconify.design/logos/python.svg" alt="Python" loading="lazy" /></span>
+                <span class="kn-logo"><img src="https://api.iconify.design/simple-icons/scikitlearn.svg?color=%23F7931E" alt="scikit-learn" loading="lazy" /></span>
+                <span class="kn-logo"><img src="https://api.iconify.design/logos/jupyter.svg" alt="Jupyter Notebook" loading="lazy" /></span>
+              </span>
+            </span>
+            <span class="w-arrow">Machine Learning ↗</span>
+          </a></li>
+          <li data-cat="Machine Learning"><a href="https://github.com/Khangnguyen01/ewallet-churn-prediction" target="_blank" rel="noopener noreferrer">
+            <span>
+              <span class="w-title">E-Wallet Churn Prediction: Trees vs DNN vs LSTM/GRU</span>
+              <p class="w-desc">Binary 6-month churn model for a Vietnamese e-wallet — benchmarking tree/ensemble baselines (LightGBM, XGBoost, Random Forest) against DNN, LSTM and GRU, plus when the model actually needs retraining.</p>
+              <p class="w-impact">Result — RandomForest/XGBoost/LightGBM/DNN all land within ~1pt AUC (0.68-0.69); LSTM/GRU trail well behind (AUC ~0.52) from a documented input-signal gap, not a training bug. Calibrated the decision threshold to hit 92% recall on churn (from 67% at the default 0.5) — the deliberate precision trade-off this retention use case calls for.</p>
+              <span class="w-tools">
+                <span class="kn-logo"><img src="https://api.iconify.design/logos/pytorch-icon.svg" alt="PyTorch" loading="lazy" /></span>
+                <span class="kn-logo"><img src="https://api.iconify.design/simple-icons/scikitlearn.svg?color=%23F7931E" alt="scikit-learn" loading="lazy" /></span>
+                <span class="kn" title="Optuna"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/></svg></span>
+                <span class="kn-logo"><img src="https://api.iconify.design/logos/jupyter.svg" alt="Jupyter Notebook" loading="lazy" /></span>
+              </span>
+            </span>
+            <span class="w-arrow">Machine Learning ↗</span>
+          </a></li>
+        </ul>
+        <p class="work-stackline reveal">Core stack — Python · SQL · Pandas · Power BI · BigQuery · dbt · Airflow · Docker · PyTorch</p>
+      </div>
+    </section>
+
+    <hr class="hr" />
+
+    <!-- ============================================================ CASE STUDIES -->
+    <section id="cases">
+      <div class="wrap">
+        <div class="section-head cases-head reveal">
+          <p class="eyebrow">In-depth work</p>
+          <h2>Case studies.</h2>
+          <p class="cases-lede">Three domains, three employers — the actual work behind the résumé lines, not a synthetic exercise.</p>
+        </div>
+        <ul class="caselist reveal-stagger reveal">
+          <li>
+            <div>
+              <span class="case-title">Fintech &amp; Credit Risk — Viettel Digital Service</span>
+              <p class="case-desc">Data platform reliability and credit-risk feature engineering for a lending product — building the infrastructure that catches data problems before they reach a credit-scoring model, not just the model itself.</p>
+              <p class="case-highlight">Designed a self-hosted observability platform (ClickHouse + Airflow) with statistical drift detection across 150+ feature columns, at zero license cost — it caught a real production incident, including a full week of missing data volume and a significant null-rate spike, before either reached the model.</p>
+            </div>
+            <div class="case-viz">
+              <canvas class="viz-drift" width="200" height="200" role="img" aria-label="Schematic monitoring chart showing a data-quality spike being caught against a stable baseline"></canvas>
+              <p class="case-viz-cap">Drift detection, illustrative</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <span class="case-title">Mobile Gaming — FPT AdOne, PixOn Game Studio</span>
+              <p class="case-desc">Live-ops analytics for a mobile game studio — game economy and retention tuning backed by Looker Studio dashboards, statistical testing, and ML models predicting which players convert and what they're worth.</p>
+              <p class="case-highlight">Built classification models predicting which players become payers and regression models forecasting their LTV — turning game-economy tuning into a testable hypothesis instead of a gut call on balance patches.</p>
+            </div>
+            <div class="case-viz">
+              <canvas class="viz-gauge" width="200" height="200" data-value="78" role="img" aria-label="Gauge showing an illustrative predicted-payer confidence score"></canvas>
+              <p class="case-viz-cap">Payer prediction, illustrative</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <span class="case-title">E-commerce &amp; Digital Marketing — BlueStars LLC</span>
+              <p class="case-desc">Campaign and inventory analytics across e-commerce marketplaces — Power BI reporting paired with regression and classification models turning ad spend and stock decisions from reactive into anticipated.</p>
+              <p class="case-highlight">Regression models forecasting sales and inventory needs, paired with classification models flagging which products were likely to succeed — before the ad budget was committed, not after.</p>
+            </div>
+            <div class="case-viz">
+              <canvas class="viz-stack" width="200" height="200" role="img" aria-label="Bar showing an illustrative split of products by predicted-success class"></canvas>
+              <p class="case-viz-cap">Success split, illustrative</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <hr class="hr" />
+
+    <!-- ============================================================ DASHBOARDS -->
+    <section id="dashboards">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="live-badge"><span class="pulse" aria-hidden="true"></span>Live reports</p>
+          <h2>Dashboards.</h2>
+          <p class="cases-lede">Four Power BI dashboards, live and interactive — not screenshots.</p>
+          <p class="dash-hint">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 8v5l3 2"/></svg>
+            <span>Each report can hold several pages — check the page counter (e.g. <b>3&nbsp;/&nbsp;9</b>) at the bottom of the frame, and zoom in for full detail.</span>
+          </p>
+        </div>
+        <div class="dash-carousel reveal-stagger reveal">
+          <div class="dash-viewport">
+            <div class="dash-track">
+              <div class="dash-slide">
+                <p class="dash-cap">Search Terms — Digital Marketing</p>
+                <div class="embed-frame">
+                  <iframe title="Search Terms Report" src="https://app.powerbi.com/view?r=eyJrIjoiY2ZmZTBkZjUtZGU5Mi00NzcyLThlMGQtZTFhMmUyNWU1ZmI5IiwidCI6IjVjODQ4OTg2LWI4ZWUtNDJiMC1iNTIxLWY1ZTM4NzBhYjMxMiIsImMiOjEwfQ%3D%3D" frameborder="0" allowFullScreen="true" loading="lazy"></iframe>
+                </div>
+              </div>
+              <div class="dash-slide">
+                <p class="dash-cap">Daily Check</p>
+                <div class="embed-frame">
+                  <iframe title="Daily Check" src="https://app.powerbi.com/view?r=eyJrIjoiNThiNDJjNzktOTk5Zi00MTJiLWFlOWItZWI0MzI0YjEzYWNjIiwidCI6IjVjODQ4OTg2LWI4ZWUtNDJiMC1iNTIxLWY1ZTM4NzBhYjMxMiIsImMiOjEwfQ%3D%3D" frameborder="0" allowFullScreen="true" loading="lazy"></iframe>
+                </div>
+              </div>
+              <div class="dash-slide">
+                <p class="dash-cap">Market Research</p>
+                <div class="embed-frame">
+                  <iframe title="Niche & Product Research" src="https://app.powerbi.com/view?r=eyJrIjoiYmU2YmExYzUtNjdhYS00MjM4LWJiMzAtMWU4YTg3ZTZlNDI2IiwidCI6IjVjODQ4OTg2LWI4ZWUtNDJiMC1iNTIxLWY1ZTM4NzBhYjMxMiIsImMiOjEwfQ%3D%3D" frameborder="0" allowFullScreen="true" loading="lazy"></iframe>
+                </div>
+              </div>
+              <div class="dash-slide">
+                <p class="dash-cap">Ad Overall</p>
+                <div class="embed-frame">
+                  <iframe title="Ad" src="https://app.powerbi.com/view?r=eyJrIjoiODZlNDlhZmItZTk3OS00ODM5LWFiMWQtNjI4MTJmYzE0ZWUyIiwidCI6IjVjODQ4OTg2LWI4ZWUtNDJiMC1iNTIxLWY1ZTM4NzBhYjMxMiIsImMiOjEwfQ%3D%3D" frameborder="0" allowFullScreen="true" loading="lazy"></iframe>
+                </div>
+              </div>
+            </div>
+            <button type="button" class="dash-nav dash-prev" aria-label="Previous dashboard">‹</button>
+            <button type="button" class="dash-nav dash-next" aria-label="Next dashboard">›</button>
+          </div>
+          <div class="dash-dots">
+            <button type="button" class="dash-dot" aria-label="Go to Search Terms dashboard"></button>
+            <button type="button" class="dash-dot" aria-label="Go to Daily Check dashboard"></button>
+            <button type="button" class="dash-dot" aria-label="Go to Market Research dashboard"></button>
+            <button type="button" class="dash-dot" aria-label="Go to Ad Overall dashboard"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="hr" />
+
+    <!-- ============================================================ EXPERIENCE -->
+    <section id="experience">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Experience</p>
+          <h2>The trajectory.</h2>
+        </div>
+        <ul class="explist reveal-stagger reveal">
+          <li>
+            <time class="tl-date">Mar 2026 — Present</time>
+            <div>
+              <div class="tl-role">Data Analyst <span class="tl-org">· Viettel Digital Service</span></div>
+              <p>Designing data platform reliability and credit-risk feature pipelines end to end — a self-hosted observability prototype on ClickHouse + Airflow, and feature engineering for a credit-scoring model.</p>
+            </div>
+          </li>
+          <li>
+            <time class="tl-date">Mar 2025 — Mar 2026</time>
+            <div>
+              <div class="tl-role">Data Analyst <span class="tl-org">· FPT AdOne — PixOn Game Studio</span></div>
+              <p>Diagnosed player drop-off and ran A/B tests across difficulty, ads and IAP pricing in BigQuery — SQL, Python and dbt-modeled KPI dashboards, cutting drop-rate at key levels ~25% and lifting D1 retention ~12%.</p>
+            </div>
+          </li>
+          <li>
+            <time class="tl-date">Aug 2023 — Mar 2025</time>
+            <div>
+              <div class="tl-role">Data Analyst <span class="tl-org">· BlueStars LLC</span></div>
+              <p>Automated Python ETL (Selenium, Gmail API) for 1,000+ products and 5,000+ Amazon campaigns, and built star-schema Power BI dashboards tracking ACOS/ROAS/TACoS — driving budget calls that lowered TACoS and lifted ROAS.</p>
+            </div>
+          </li>
+          <li>
+            <time class="tl-date">Sep 2019 — Jul 2023</time>
+            <div>
+              <div class="tl-role">Marketing Management <span class="tl-org">· National Economics University</span></div>
+              <p>GPA 3.61/4.0 — High Distinction, Top 10 GPA, Master's scholarship.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================================================ TOOLKIT -->
+    <section class="toolkit" id="toolkit">
+      <div class="wrap">
+        <div class="toolkit-head-row">
+          <div class="section-head reveal" style="margin-bottom:0;">
+            <p class="eyebrow">Toolkit</p>
+            <h2>Instruments, calibrated.</h2>
+            <p>Three years in production — tuned to these, daily.</p>
+          </div>
+          <div class="case-viz reveal">
+            <canvas class="viz-radar" width="170" height="170" role="img" aria-label="Radar chart showing breadth of skills across four disciplines"></canvas>
+            <p class="case-viz-cap">Breadth by discipline</p>
+          </div>
+        </div>
+        <div class="kit-grid reveal">
+          <div>
+            <p class="kit-head">Languages &amp; Analysis</p>
+            <ul class="kit-list">
+              <li class="kit-chip"><span class="kn-logo"><img src="https://api.iconify.design/logos/python.svg" alt="" loading="lazy" /></span>Python</li>
+              <li class="kit-chip"><span class="kn"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></span>SQL</li>
+              <li class="kit-chip"><span class="kn-logo"><img src="https://api.iconify.design/logos/git-icon.svg" alt="" loading="lazy" /></span>Git</li>
+              <li class="kit-chip"><span class="kn-logo"><img src="https://api.iconify.design/logos/pandas-icon.svg" alt="" loading="lazy" /></span>Pandas</li>
+              <li class="kit-chip"><span class="kn-logo"><img src="https://api.iconify.design/logos/numpy.svg" alt="" loading="lazy" /></span>NumPy</li>
+              <li class="kit-chip"><span class="kn"><svg viewBox="0 0 24 24"><path d="M3 20h18M3 20c3-1 4-14 9-14s6 13 9 14"/></svg></span>Statistics</li>
+              <li class="kit-chip"><span class="kn-logo"><img src="https://api.iconify.design/logos/matplotlib-icon.svg" alt="" loading="lazy" /></span>Matplotlib</li>
+              <li class="kit-chip"><span class="kn-logo"><img src="https://api.iconify.design/logos/seaborn-icon.svg" alt="" loading="lazy" /></span>Seaborn</li>
+              <li class="kit-chip"><span class="kn-logo"><img src="https://api.iconify.design/logos/jupyter.svg" alt="" loading="lazy" /></span>Jupyter Notebook</li>
+              <li class="kit-chip"><span class="kn-logo"><img src="https://api.iconify.design/logos/visual-studio-code.svg" alt="" loading="lazy" /></span>VS Code</li>
+            </ul>
+          </div>
+          <div>
+            <p class="kit-head">Data Engineering</p>
+            <ul class="kit-list">
+              <li class="kit-chip"><span class="kn-logo"><img src="https://api.iconify.design/simple-icons/googlebigquery.svg?color=%234285F4" alt="" loading="lazy" /></span>BigQuery</li>
+              <li class="kit-chip"><span class="kn-logo"><img src="https://api.iconify.design/simple-icons/clickhouse.svg?color=%23FFCB01" alt="" loading="lazy" /></span>ClickHouse</li>
+              <li class="kit-chip"><span class="kn-logo"><img src="https://api.iconify.design/logos/dbt-icon.svg" alt="" loading="lazy" /></span>dbt</li>
+              <li class="kit-chip"><span class="kn-logo"><img src="https://api.iconify.design/logos/airflow-icon.svg" alt="" loading="lazy" /></span>Airflow</li>
+              <li class="kit-chip"><span class="kn-logo"><img src="https://api.iconify.design/logos/docker-icon.svg" alt="" loading="lazy" /></span>Docker</li>
+              <li class="kit-chip"><span class="kn-logo"><img src="https://api.iconify.design/logos/google-analytics.svg" alt="" loading="lazy" /></span>GA4</li>
+              <li class="kit-chip"><span class="kn-logo"><img src="https://api.iconify.design/logos/google-cloud.svg" alt="" loading="lazy" /></span>Google Cloud</li>
+              <li class="kit-chip"><span class="kn"><svg viewBox="0 0 24 24"><path d="M3 4h18l-7 9v6l-4 2v-8z"/></svg></span>Feature Engineering</li>
+              <li class="kit-chip"><span class="kn"><svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg></span>Data Observability</li>
+            </ul>
+          </div>
+          <div>
+            <p class="kit-head">Machine Learning</p>
+            <ul class="kit-list">
+              <li class="kit-chip"><span class="kn"><svg viewBox="0 0 24 24"><circle cx="4" cy="6" r="1.5"/><circle cx="4" cy="18" r="1.5"/><circle cx="14" cy="12" r="1.5"/><circle cx="22" cy="6" r="1.5"/><circle cx="22" cy="18" r="1.5"/><path d="M4 6L14 12M4 18L14 12M14 12L22 6M14 12L22 18"/></svg></span>Machine Learning</li>
+              <li class="kit-chip"><span class="kn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="4" width="16" height="4" rx="1"/><rect x="4" y="10" width="16" height="4" rx="1"/><rect x="4" y="16" width="16" height="4" rx="1"/></svg></span>Deep Learning</li>
+              <li class="kit-chip"><span class="kn"><svg viewBox="0 0 24 24"><circle cx="4" cy="17" r="1.3"/><circle cx="9" cy="12" r="1.3"/><circle cx="14" cy="15" r="1.3"/><circle cx="19" cy="6" r="1.3"/><path d="M2 19 20 5"/></svg></span>Regression</li>
+              <li class="kit-chip"><span class="kn"><svg viewBox="0 0 24 24"><circle cx="12" cy="4" r="1.5"/><circle cx="5" cy="20" r="1.5"/><circle cx="19" cy="20" r="1.5"/><path d="M12 5.6 5 18.4M12 5.6l7 12.8"/></svg></span>Classification</li>
+              <li class="kit-chip"><span class="kn-logo"><img src="https://api.iconify.design/logos/pytorch-icon.svg" alt="" loading="lazy" /></span>PyTorch</li>
+              <li class="kit-chip"><span class="kn-logo"><img src="https://api.iconify.design/simple-icons/scikitlearn.svg?color=%23F7931E" alt="" loading="lazy" /></span>scikit-learn</li>
+              <li class="kit-chip"><span class="kn"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/></svg></span>Optuna</li>
+              <li class="kit-chip"><span class="kn"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg></span>MLOps</li>
+            </ul>
+          </div>
+          <div>
+            <p class="kit-head">BI, Visualization &amp; Automation</p>
+            <ul class="kit-list">
+              <li class="kit-chip"><span class="kn-logo"><img src="https://api.iconify.design/logos/microsoft-power-bi.svg" alt="" loading="lazy" /></span>Power BI</li>
+              <li class="kit-chip"><span class="kn-logo"><img src="https://api.iconify.design/logos/looker-icon.svg" alt="" loading="lazy" /></span>Looker Studio</li>
+              <li class="kit-chip"><span class="kn-logo"><img src="https://api.iconify.design/vscode-icons/file-type-excel.svg" alt="" loading="lazy" /></span>Excel</li>
+              <li class="kit-chip"><span class="kn-logo"><img src="https://api.iconify.design/selfhst/google-sheets.svg" alt="" loading="lazy" /></span>Google Sheets</li>
+              <li class="kit-chip"><span class="kn-logo"><img src="https://api.iconify.design/simple-icons/gmail.svg?color=%23EA4335" alt="" loading="lazy" /></span>Gmail API</li>
+              <li class="kit-chip"><span class="kn-logo"><img src="https://api.iconify.design/simple-icons/selenium.svg?color=%2343B02A" alt="" loading="lazy" /></span>Selenium</li>
+            </ul>
+          </div>
+        </div>
+        <div class="domain-block reveal">
+          <p class="kit-head">Domain knowledge</p>
+          <p class="domain-line">Digital Marketing · E-commerce · Mobile Gaming · Fintech · Credit Scoring · Fraud Detection</p>
+        </div>
+      </div>
+    </section>
+
+    <hr class="hr" />
+
+    <!-- ============================================================ CONTACT -->
+    <section id="contact">
+      <div class="wrap contact-final">
+        <p class="eyebrow reveal">Contact</p>
+        <h2 class="reveal">Have a data problem<br />worth solving? <em>Let's talk.</em></h2>
+        <p class="contact-lede reveal">Whether it's a project, a role, or just a question about a dashboard — my inbox is open. Based in Vietnam, working with teams anywhere.</p>
+        <div class="contact-links reveal">
+          <a class="contact-link" href="mailto:khangnguyenforwork@outlook.com" title="khangnguyenforwork@outlook.com" aria-label="Email khangnguyenforwork@outlook.com">
+            <span class="cl-icon"><img src="https://api.iconify.design/vscode-icons/file-type-outlook.svg" alt="" loading="lazy" /></span>Mail
+          </a>
+          <a class="contact-link" href="https://www.linkedin.com/in/npkhang0304/" target="_blank" rel="noopener noreferrer" title="linkedin.com/in/npkhang0304" aria-label="LinkedIn: npkhang0304">
+            <span class="cl-icon"><img src="https://api.iconify.design/logos/linkedin-icon.svg" alt="" loading="lazy" /></span>LinkedIn
+          </a>
+          <a class="contact-link" href="https://github.com/Khangnguyen01" target="_blank" rel="noopener noreferrer" title="github.com/Khangnguyen01" aria-label="GitHub: Khangnguyen01">
+            <span class="cl-icon"><img src="https://api.iconify.design/logos/github-icon.svg" alt="" loading="lazy" /></span>GitHub
+          </a>
+          <a class="contact-link" href="tel:+84889559390" title="+84 889 559 390" aria-label="Phone: +84 889 559 390">
+            <span class="cl-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 5c0 8.3 6.7 15 15 15l2-4-5-2-1.5 1.5A11 11 0 0 1 8.5 9.5L10 8 8 3 4 5Z"/></svg></span>Phone
+          </a>
+          <a class="contact-link" href="/assets/Khang-Phuc-Nguyen-CV.pdf" download="Khang-Phuc-Nguyen-CV.pdf" aria-label="Download CV (PDF)">
+            <span class="cl-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 19h16"/></svg></span>Download CV
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-row">
+      <span>© 2026 Khang Phuc Nguyen</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
